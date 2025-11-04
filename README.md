@@ -1,5 +1,7 @@
 # RoadMaster: Mastering Road Segmentation using Deep Neural Networks
 
+Team **MagicaL**: Anand Choudhary, Juan Garcia Giraldo, Luca Sbicego
+
 ## Setting Up the Repository
 
 To use the code, you'll first need to create a virtual environment to install the requirements as well as the repository. In your virtual environment, run:
